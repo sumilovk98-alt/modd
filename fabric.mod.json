@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "talismanswap",
+  "version": "${version}",
+  "name": "Talisman Swap",
+  "environment": "client",
+  "entrypoints": { "client": ["ru.swap.TalismanSwap"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.4", "fabric-api": "*" }
+}
